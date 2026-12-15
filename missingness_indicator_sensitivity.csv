@@ -1,0 +1,7 @@
+Model,Add_indicator,AUC,Brier
+LR,False,0.5474,0.2488
+LR,True,0.5404,0.2488
+RF,False,0.6611,0.2158
+RF,True,0.6541,0.2174
+XGB,False,0.6347,0.2296
+XGB,True,0.637,0.2284

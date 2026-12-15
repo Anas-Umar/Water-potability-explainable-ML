@@ -1,0 +1,11 @@
+Feature,Train_missing_pct,Test_missing_pct,Train_n_missing,Test_n_missing
+ph,14.77,15.85,387,104
+Hardness,0.0,0.0,0,0
+Solids,0.0,0.0,0,0
+Chloramines,0.0,0.0,0,0
+Sulfate,23.85,23.78,625,156
+Conductivity,0.0,0.0,0,0
+Organic_carbon,0.0,0.0,0,0
+Trihalomethanes,5.11,4.27,134,28
+Turbidity,0.0,0.0,0,0
+ANY,38.66,38.41,1013,252
